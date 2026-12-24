@@ -1,4 +1,23 @@
 ///|
+/// Build a flat index once. A large string match produces deeply nested
+/// branches that overflow the native and Wasm release toolchains.
+let unicode_index : Map[String, String] = {
+  let index : Map[String, String] = Map([])
+  for entry in unicode_entries {
+    let (names, data) = entry
+    for name in names.split(" ") {
+      index[name.to_owned()] = data
+    }
+  }
+  index
+}
+
+///|
+fn unicode_data(key : String) -> String? {
+  unicode_index.get(key)
+}
+
+///|
 /// The generated table stores decimal code points, separated by commas
 /// within a range or sequence and semicolons between entries.
 fn numbers(s : StringView) -> Array[Int32] {

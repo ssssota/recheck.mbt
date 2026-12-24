@@ -1,0 +1,6 @@
+import {
+  "ssssota/recheck",
+  "moonbitlang/core/env",
+}
+
+pkgtype(kind: "executable")

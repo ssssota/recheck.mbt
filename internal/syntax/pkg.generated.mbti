@@ -1,0 +1,61 @@
+// Generated file, DON'T EDIT IT
+package "ssssota/recheck/internal/syntax"
+
+// Values
+pub fn line_ranges() -> Array[(Int32, Int32)]
+
+pub fn parse(String, String) -> (Expr, Bool, Mode) raise Failure
+
+pub fn word_ranges() -> Array[(Int32, Int32)]
+
+// Errors
+pub(all) suberror Failure {
+  Reason(String)
+  UnsupportedSyntax(String)
+  NfaLimit(String)
+}
+
+// Types and methods
+pub enum Assertion {
+  Start
+  End
+  LineStart
+  LineEnd
+  Word
+  NonWord
+}
+
+pub(all) struct Charset {
+  ranges : Array[(Int32, Int32)]
+  inverted : Bool
+}
+pub fn Charset::has(Self, Int32) -> Bool
+
+pub(all) enum Expr {
+  Located(Expr, Int32, Int32)
+  LargeStringSet
+  Atom(Charset)
+  Seq(Array[Expr])
+  Alt(Array[Expr])
+  Repeat(Expr, Int32, Int32?, Bool)
+  Capture(Int32, Expr)
+  Backref(Int32)
+  Named(String)
+  Look(Expr, Bool, Bool)
+  Boundary(Assertion)
+}
+pub fn Expr::bounded(Self) -> Bool
+pub fn Expr::captures(Self, Array[Int32]) -> Unit
+
+pub struct Mode {
+  fold : Bool
+  unicode : Bool
+  sets : Bool
+}
+pub fn Mode::canonical(Self, Int32) -> Int32
+pub fn Mode::closure(Self, Array[(Int32, Int32)]) -> Array[(Int32, Int32)]
+pub fn Mode::max_char(Self) -> Int32
+
+// Type aliases
+
+// Traits

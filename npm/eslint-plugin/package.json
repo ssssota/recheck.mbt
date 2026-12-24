@@ -1,0 +1,42 @@
+{
+  "name": "@ssssota/eslint-plugin-recheck",
+  "version": "0.1.0",
+  "description": "Check regular expression complexity with ESLint or Oxlint",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ssssota/recheck.mbt.git",
+    "directory": "npm/eslint-plugin"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./oxlint": {
+      "types": "./oxlint.d.ts",
+      "default": "./oxlint.js"
+    }
+  },
+  "files": ["index.js", "index.d.ts", "oxlint.js", "oxlint.d.ts", "rule.js"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@ssssota/recheck": "workspace:*"
+  },
+  "peerDependencies": {
+    "eslint": ">=9",
+    "oxlint": ">=1"
+  },
+  "peerDependenciesMeta": {
+    "eslint": { "optional": true },
+    "oxlint": { "optional": true }
+  },
+  "devDependencies": {
+    "eslint": "^10.0.0",
+    "oxlint": "^1.50.0"
+  }
+}

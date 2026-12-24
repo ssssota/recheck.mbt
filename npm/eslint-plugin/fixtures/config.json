@@ -1,0 +1,5 @@
+{
+  "jsPlugins": ["@ssssota/eslint-plugin-recheck/oxlint"],
+  "categories": { "correctness": "off" },
+  "rules": { "recheck/no-redos": "error" }
+}

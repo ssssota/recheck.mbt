@@ -1,0 +1,4 @@
+import {
+  "ssssota/recheck/internal/automaton",
+  "ssssota/recheck/internal/syntax",
+}

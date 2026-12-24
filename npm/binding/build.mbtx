@@ -1,0 +1,15 @@
+----
+import {
+  "moonbitlang/core/async/fs",
+}
+----
+
+///|
+fn main {
+  @fs.mkdir("dist", allow_existing=true)
+  let artifact = "../../_build/wasm-gc/release/build/npm/binding/binding.wasm"
+  @fs.write_binary("dist/binding.wasm", @fs.read_binary(artifact))
+  for name in ["LICENSE", "LICENSE.recheck", "LICENSE.unicode"] {
+    @fs.write_binary("dist/" + name, @fs.read_binary("../../" + name))
+  }
+}

@@ -1,0 +1,15 @@
+.nav, .main { width: min(900px, 92%); margin: auto }
+.header { background: white; border-bottom: 1px solid #dde4ed }
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  height: 68px;
+}
+.nav strong { font: bold 21px monospace; letter-spacing: -1px }
+.nav strong span { color: #54677b }
+.nav b { background: #142639; color: #67efcc; border-radius: 8px; padding: 4px 6px }
+.nav a { color: inherit; font-weight: 600; text-decoration: none }
+.nav a:hover { text-decoration: underline }

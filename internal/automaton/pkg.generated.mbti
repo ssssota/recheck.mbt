@@ -1,0 +1,37 @@
+// Generated file, DON'T EDIT IT
+package "ssssota/recheck/internal/automaton"
+
+import {
+  "ssssota/recheck/internal/syntax",
+}
+
+// Values
+pub fn analyze(@syntax.Expr, Bool, @syntax.Mode, Evidence?) -> Complexity raise @syntax.Failure
+
+// Errors
+
+// Types and methods
+#derive(Eq)
+pub enum Complexity {
+  Constant
+  Linear
+  Polynomial(Int32)
+  Exponential
+}
+
+pub struct Evidence {
+  mut trace : Trace?
+  mut upper_bound : Complexity?
+}
+pub fn Evidence::new() -> Self
+
+pub struct Trace {
+  locations : Map[Int32, (Int32, Int32)]
+  hot : UInt64
+  warm : UInt64
+  cold : UInt64
+}
+
+// Type aliases
+
+// Traits

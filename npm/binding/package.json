@@ -1,0 +1,27 @@
+{
+  "name": "@ssssota/recheck",
+  "version": "0.1.0",
+  "description": "JavaScript bindings for the MoonBit recheck analyzer",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ssssota/recheck.mbt.git",
+    "directory": "npm/binding"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "browser": "./browser.js",
+      "node": "./index.js",
+      "default": "./browser.js"
+    }
+  },
+  "files": ["index.js", "browser.js", "runtime.js", "index.d.ts", "dist/binding.wasm", "dist/LICENSE*"],
+  "scripts": {
+    "build": "moon build --target wasm-gc --release . && moonx build.mbtx",
+    "prepack": "pnpm run build",
+    "test": "node --test"
+  }
+}

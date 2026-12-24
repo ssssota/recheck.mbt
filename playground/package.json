@@ -1,0 +1,33 @@
+{
+  "name": "playground",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test:browser": "pnpm run build && node --test playground.test.mjs",
+    "predev": "pnpm --filter @ssssota/recheck run build",
+    "prebuild": "pnpm --filter @ssssota/recheck run build",
+    "build": "pracht build",
+    "dev": "pracht typegen && pracht dev",
+    "typegen": "pracht typegen",
+    "typecheck": "pracht typegen && tsrs --noEmit && tsrs --noEmit --project tsconfig.client.json",
+    "preview": "pracht preview"
+  },
+  "dependencies": {
+    "@pracht/adapter-static": "^1.0.0",
+    "@pracht/core": "^1.1.0",
+    "@ssssota/recheck": "workspace:*",
+    "preact": "^11.0.1",
+    "preact-render-to-string": "^6.7.0"
+  },
+  "devDependencies": {
+    "@pracht/cli": "^1.19.1",
+    "@pracht/vite-plugin": "^1.1.0",
+    "playwright-core": "^1.66.1",
+    "tsrs": "0.24.0-ts7.1.0-beta",
+    "vite": "^8.0.0"
+  }
+}

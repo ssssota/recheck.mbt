@@ -1,0 +1,54 @@
+{
+  "skills": {
+    "moonbit-agent-guide": {
+      "commit": "964304f806ba0892f2df26bfa41259e1e8116ce4",
+      "computedHash": "31d9b75a8ca7550bea3b8cdaa5a5ebed87c6dc65453e6fa252e9e7e98f3c05f5",
+      "skillPath": "skills/moonbit-agent-guide/SKILL.md",
+      "source": "moonbitlang/skills",
+      "sourceType": "github"
+    },
+    "moonbit-c-binding": {
+      "commit": "964304f806ba0892f2df26bfa41259e1e8116ce4",
+      "computedHash": "389a223cbf2c43e32502b8a7b71cd06100ea692f3745ee93f143a52da9c3f136",
+      "skillPath": "skills/moonbit-c-binding/SKILL.md",
+      "source": "moonbitlang/skills",
+      "sourceType": "github"
+    },
+    "moonbit-extract-spec-test": {
+      "commit": "964304f806ba0892f2df26bfa41259e1e8116ce4",
+      "computedHash": "85553ee30b4206fca81a8bfba5d328c668f9d737f5a83fd09d90e3b123a22d28",
+      "skillPath": "skills/moonbit-extract-spec-test/SKILL.md",
+      "source": "moonbitlang/skills",
+      "sourceType": "github"
+    },
+    "moonbit-orientation": {
+      "commit": "964304f806ba0892f2df26bfa41259e1e8116ce4",
+      "computedHash": "30f7704ef4d9c00024aee8fabf78d271bb9b92920a38ca59838c2896cfc92bae",
+      "skillPath": "skills/moonbit-orientation/SKILL.md",
+      "source": "moonbitlang/skills",
+      "sourceType": "github"
+    },
+    "moonbit-proof": {
+      "commit": "964304f806ba0892f2df26bfa41259e1e8116ce4",
+      "computedHash": "a25631f45ccec3688ce09f2e4638ec3d370c45cbd67d588dfcc8d13f041bf470",
+      "skillPath": "skills/moonbit-proof/SKILL.md",
+      "source": "moonbitlang/skills",
+      "sourceType": "github"
+    },
+    "moonbit-refactoring": {
+      "commit": "964304f806ba0892f2df26bfa41259e1e8116ce4",
+      "computedHash": "830b5e75a25e636fb9b9e90f3ca7c927653b8d825977365daa98c098ee435db7",
+      "skillPath": "skills/moonbit-refactoring/SKILL.md",
+      "source": "moonbitlang/skills",
+      "sourceType": "github"
+    },
+    "moonbit-spec-test-development": {
+      "commit": "964304f806ba0892f2df26bfa41259e1e8116ce4",
+      "computedHash": "f4fd46f1570c895ae12ccd91e5c7d7853c20dc7dc60c23640b57c8cc27cbdba4",
+      "skillPath": "skills/moonbit-spec-test-development/SKILL.md",
+      "source": "moonbitlang/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

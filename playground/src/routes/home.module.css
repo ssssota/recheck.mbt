@@ -1,0 +1,40 @@
+.row, .examples, .legend, .input { display:flex; align-items:center; gap:10px; flex-wrap:wrap }
+.row { justify-content:space-between }
+.page p, .page footer, .legend { color:#54677b }
+.page h1 { font-size:clamp(28px,5vw,46px); line-height:1.2; letter-spacing:-.045em; margin:44px 0 8px }
+.page h1 span { color:#069479 }
+.page p { margin:6px 0 0; overflow-wrap:anywhere }
+.editor, .output { padding:clamp(18px,4vw,30px); border-radius:17px; box-shadow:0 5px 16px #1b354407 }
+.editor { background:#16263b; color:white; margin:26px 0 18px }
+.page label, .caption, .page h3 { font-size:14px; font-weight:700 }
+.page small, .examples { color:#b3c6d9; font-size:13px }
+.input { background:#0e1b2c; border:1px solid #435367; padding:14px; margin:12px 0 18px; border-radius:9px; flex-wrap:nowrap; color:#65ebd0 }
+.input:focus-within { border-color:#65ebd0 }
+.input, .page input, .page code { font:clamp(18px,3vw,26px)/1.5 Consolas,monospace }
+.input input { background:none; border:none; min-width:0; flex:1; color:white; padding:0 }
+.input input:last-child { flex:0 0 5.1ch; color:inherit; font-size:18px }
+.input input::placeholder { color:#93a8bf }
+.page button { font:inherit; color:inherit; border:1px solid #57667d; border-radius:7px; padding:5px 12px; background:none; cursor:pointer }
+.page button:hover, .page button[aria-pressed=true] { color:#7ff4dc; background:#1c414c; border-color:#59c5b1 }
+.output { background:white; border:1px solid #dde4ed }
+.caption { color:#566b80; margin-bottom:10px }
+.page h2 { margin:0; font-size:26px }
+.badge { color:#a32c20; background:#ffebe6; font-size:14px; font-weight:600; padding:5px 12px; border-radius:20px }
+.safe { color:#056550; background:#d5f9ed }
+.page h3 { margin:23px 0 8px }
+.trace, .page pre { background:#f4f7fa; padding:14px 18px; border-radius:9px; overflow:auto; white-space:pre }
+.output mark { color:inherit; border-radius:4px; padding:2px 3px }
+.hot { background:#ffb5ac }
+.warm { background:#ffe1a1 }
+.cold { background:#cae4ff }
+.legend, .page footer { font-size:13px; margin-top:12px }
+.legend mark { padding:0 7px }
+.page details { border-top:1px solid #e1e8ef; margin-top:24px; padding-top:18px }
+.page summary { cursor:pointer; font:600 14px monospace }
+.page pre { max-height:400px }
+.page footer { text-align:center; margin:22px 0 40px }
+@media (max-width: 540px) {
+  .examples { gap: 6px }
+  .page button { padding: 4px 7px }
+  .page h1 { margin-top: 28px }
+}

@@ -1,0 +1,95 @@
+// Generated file, DON'T EDIT IT
+package "ssssota/recheck"
+
+import {
+  "moonbitlang/core/debug",
+  "moonbitlang/core/json",
+}
+
+// Values
+pub fn check(String, flags? : String) -> Diagnostics
+
+pub fn check_detailed(String, flags? : String) -> DetailedDiagnostics
+
+// Errors
+
+// Types and methods
+#derive(Eq, @debug.Debug, @json.ToJson)
+pub(all) enum Complexity {
+  Constant
+  Linear
+  Polynomial(Int32)
+  Exponential
+}
+pub fn Complexity::summary(Self) -> String
+
+#derive(Eq, @debug.Debug)
+pub struct DetailedDiagnostics {
+  source : String
+  flags : String
+  dialect : String
+  unit_mode : UnitMode?
+  result : Diagnostics
+  checker : String?
+  error : ErrorKind?
+  hotspot : Hotspot
+  upper_bound : UpperBound?
+}
+pub fn DetailedDiagnostics::format(Self, color? : Bool) -> String
+pub fn DetailedDiagnostics::status(Self) -> String
+pub impl @json.ToJson for DetailedDiagnostics
+
+#derive(Eq, @debug.Debug, @json.ToJson)
+pub(all) enum Diagnostics {
+  Safe(Complexity)
+  Vulnerable(Complexity)
+  Unknown(String)
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) enum ErrorKind {
+  InvalidRegExp(String)
+  Unsupported(String)
+}
+pub impl @json.ToJson for ErrorKind
+
+#derive(Eq, @debug.Debug)
+pub struct Hotspot {
+  spots : Array[Spot]
+}
+pub fn Hotspot::highlight(Self, String) -> String
+pub impl @json.ToJson for Hotspot
+
+#derive(Eq, @debug.Debug)
+pub struct Spot {
+  start : Int32
+  end : Int32
+  temperature : Temperature
+}
+pub impl @json.ToJson for Spot
+
+#derive(Eq, @debug.Debug)
+pub(all) enum Temperature {
+  Hot
+  Warm
+  Cold
+}
+pub impl @json.ToJson for Temperature
+
+#derive(Eq, @debug.Debug)
+pub(all) enum UnitMode {
+  Utf16
+  Utf16CodePoint
+}
+pub impl @json.ToJson for UnitMode
+
+#derive(Eq, @debug.Debug)
+pub struct UpperBound {
+  complexity : Complexity
+  hotspot : Hotspot
+}
+pub impl @json.ToJson for UpperBound
+
+// Type aliases
+
+// Traits
